@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>TradeDesk</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="TradeDesk" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="robots" content="noindex" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://api.binance.com https://fapi.binance.com https://api.gold-api.com wss://data-stream.binance.vision wss://fstream.binance.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <link rel="icon" href="./icon.png" />
+  <script type="module" crossorigin src="./assets/index-B9IlctBx.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B1vwLDvT.css">
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <span id="logo" class="logo" title="TradeDesk"></span>
+      <button id="symbolBtn" class="symbol" title="Changer d'actif (ou tapez un nom)"></button>
+      <span id="market" class="market"></span>
+      <span class="divider"></span>
+      <div id="tfGroup" class="segmented" role="group" aria-label="Unité de temps"></div>
+      <span class="divider"></span>
+      <button id="indBtn" class="text-btn">Indicateurs</button>
+      <button id="replayBtn" class="text-btn" title="Rejouer le marché bougie par bougie">Replay</button>
+      <span class="grow"></span>
+      <button id="alertBtn" class="icon-btn" title="Alertes de prix"></button>
+      <button id="shotBtn" class="icon-btn" title="Capture d'écran"></button>
+      <button id="newWinBtn" class="icon-btn" title="Ouvrir une autre fenêtre (2e écran)"></button>
+      <span class="divider"></span>
+      <button id="themeBtn" class="icon-btn" title="Thème clair / sombre"></button>
+      <button id="settingsBtn" class="icon-btn" title="Réglages"></button>
+      <button id="helpBtn" class="icon-btn" title="Aide"></button>
+      <button id="fsBtn" class="icon-btn" title="Plein écran"></button>
+    </header>
+
+    <div id="main">
+      <nav id="tools" aria-label="Outils de dessin"></nav>
+      <div id="chartWrap">
+        <div id="chart"></div>
+        <canvas id="overlay"></canvas>
+        <div id="legend"></div>
+        <div id="indLegend"></div>
+        <button id="liveBtn" class="floating icon-btn" title="Revenir à la dernière bougie" aria-label="Revenir à la dernière bougie" hidden></button>
+        <div id="countdown" hidden title="Temps restant avant la clôture de la bougie"></div>
+        <div id="drawBar" class="floating" hidden></div>
+        <div id="replayBadge" hidden>Replay · <span id="rpTime"></span></div>
+        <div id="replayPick" class="floating" hidden>
+          <span>Clique sur la bougie de départ, ou choisis une date</span>
+          <form id="rpDateForm">
+            <input id="rpDate" type="datetime-local" aria-label="Date de départ">
+            <button id="rpGo" class="btn" type="submit">Aller</button>
+          </form>
+          <button id="rpCancel" class="btn" type="button">Annuler</button>
+        </div>
+        <div id="replayBar" class="floating" hidden>
+          <button id="rpRestart" class="icon-btn" title="Revenir au départ (Maj ←)"></button>
+          <button id="rpPlay" class="icon-btn" title="Lecture / pause (Maj ↓)"></button>
+          <button id="rpStep" class="icon-btn" title="Bougie suivante (Maj →)"></button>
+          <select id="rpSpeed" title="Vitesse (Maj ↑)">
+            <option value="1000">1×</option>
+            <option value="500">2×</option>
+            <option value="200">5×</option>
+            <option value="100">10×</option>
+          </select>
+          <button id="rpPick" class="icon-btn" title="Choisir un autre départ"></button>
+          <button id="rpExit" class="btn">Quitter</button>
+        </div>
+      </div>
+    </div>
+
+    <footer id="bottombar">
+      <nav id="periods" aria-label="Période affichée"></nav>
+      <span class="grow"></span>
+      <span id="status" class="status"></span>
+      <span class="scale-btns">
+        <button id="logBtn" title="Échelle logarithmique">log</button>
+        <button id="autoBtn">auto</button>
+      </span>
+      <a class="attr" href="https://www.tradingview.com/" target="_blank" rel="noopener">Graphiques TradingView</a>
+      <span id="clock"></span>
+    </footer>
+  </div>
+
+  <div id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><h3 id="modalTitle"></h3><button id="modalClose" class="icon-btn" title="Fermer"></button></div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <div id="toasts" aria-live="polite"></div>
+</body>
+</html>
