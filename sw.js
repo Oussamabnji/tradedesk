@@ -1,7 +1,7 @@
 // The app opens without network (candles still need it) and updates itself.
 // VERSION and FILES are filled in by iphone/build.mjs. Prices are never cached.
-const CACHE = 'tradedesk-2.4.0-86a35b76';
-const FILES = ["./","./assets/index-B1vwLDvT.css","./assets/index-B9IlctBx.js","./icon.png","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./manifest.webmanifest"];
+const CACHE = 'tradedesk-2.8.0-d796a8a6';
+const FILES = ["./","./assets/index-B1vwLDvT.css","./assets/index-DAA20e2h.js","./icon.png","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
