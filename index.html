@@ -13,10 +13,10 @@
   <meta name="format-detection" content="telephone=no" />
   <meta name="robots" content="noindex" />
   <meta name="referrer" content="no-referrer" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://api.binance.com https://fapi.binance.com https://api.gold-api.com wss://data-stream.binance.vision wss://fstream.binance.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://api.binance.com https://data-api.binance.vision https://fapi.binance.com https://api.gold-api.com wss://data-stream.binance.vision wss://stream.binance.com:443 wss://fstream.binance.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <link rel="icon" href="./icon.png" />
-  <script type="module" crossorigin src="./assets/index-D4BZJREB.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B1vwLDvT.css">
+  <script type="module" crossorigin src="./assets/index-JeyCfsua.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D9pbB0Ps.css">
 </head>
 <body>
   <div id="app">
@@ -28,6 +28,7 @@
       <div id="tfGroup" class="segmented" role="group" aria-label="Unité de temps"></div>
       <span class="divider"></span>
       <button id="indBtn" class="text-btn">Indicateurs</button>
+      <button id="journalBtn" class="text-btn" title="Journal : trades proposés et bilan">Journal<i id="journalDot" hidden></i></button>
       <button id="replayBtn" class="text-btn" title="Rejouer le marché bougie par bougie">Replay</button>
       <span class="grow"></span>
       <button id="alertBtn" class="icon-btn" title="Alertes de prix"></button>
