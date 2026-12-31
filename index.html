@@ -15,8 +15,8 @@
   <meta name="referrer" content="no-referrer" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://api.binance.com https://data-api.binance.vision https://fapi.binance.com https://api.gold-api.com wss://data-stream.binance.vision wss://stream.binance.com:443 wss://fstream.binance.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <link rel="icon" href="./icon.png" />
-  <script type="module" crossorigin src="./assets/index-JeyCfsua.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D9pbB0Ps.css">
+  <script type="module" crossorigin src="./assets/index-Pq_80YKD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BAY1idFq.css">
 </head>
 <body>
   <div id="app">
@@ -40,6 +40,7 @@
       <button id="helpBtn" class="icon-btn" title="Aide"></button>
       <button id="fsBtn" class="icon-btn" title="Plein écran"></button>
     </header>
+    <nav id="favBar" aria-label="Marchés favoris" hidden></nav>
 
     <div id="main">
       <nav id="tools" aria-label="Outils de dessin"></nav>
@@ -60,6 +61,7 @@
           </form>
           <button id="rpCancel" class="btn" type="button">Annuler</button>
         </div>
+        <div id="reviewBar" class="floating" hidden aria-label="Vérification d'un trade du journal"></div>
         <div id="replayBar" class="floating" hidden>
           <button id="rpRestart" class="icon-btn" title="Revenir au départ (Maj ←)"></button>
           <button id="rpPlay" class="icon-btn" title="Lecture / pause (Maj ↓)"></button>
